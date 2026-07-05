@@ -1,0 +1,24 @@
+Prueba de la API
+
+Se realizó una petición POST a la ruta:
+
+http://localhost:3000/registro
+
+Con el siguiente cuerpo en formato JSON:
+
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+El servidor recibió correctamente los datos enviados y respondió con un objeto JSON que confirma el registro de la información.
+
+Respuesta del servidor:
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+Esta respuesta indica que la API procesó correctamente la solicitud y devolvió los datos recibidos junto con un mensaje de confirmación.
